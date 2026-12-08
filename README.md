@@ -112,7 +112,7 @@ bash examples/curl/quickstart.sh
 We support **1–5 non-diagnostic evaluation units** with test API credentials so your engineering team can validate hardware placement, connectivity (Wi-Fi or 4G LTE eSIM), and API integration before scaling.
 
 - **Request Evaluation**: [https://indexo.health/contact](https://indexo.health/contact?utm_source=github&utm_medium=repo_readme)
-- **Email**: `jhu@indexo.health`
+- **Email**: `hello@indexo.health`
 
 ## License
 
