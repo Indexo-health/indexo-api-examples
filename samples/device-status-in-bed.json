@@ -1,0 +1,13 @@
+{
+  "retCode": 10000,
+  "message": "Success",
+  "successData": [
+    {
+      "deviceNo": "DEMO00000001",
+      "deviceStatus": 4,
+      "stateOf4G": 1,
+      "stateOfWifi": 0
+    }
+  ],
+  "errorData": {}
+}

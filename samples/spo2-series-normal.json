@@ -1,0 +1,18 @@
+{
+  "retCode": 10000,
+  "message": "Success",
+  "successData": [
+    {
+      "device_no": "DEMO00000001",
+      "device_time": 1767225600,
+      "spo2": 98,
+      "pulse_rate": 64
+    },
+    {
+      "device_no": "DEMO00000001",
+      "device_time": 1767225601,
+      "spo2": 97,
+      "pulse_rate": 63
+    }
+  ]
+}

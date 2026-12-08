@@ -1,0 +1,9 @@
+{
+  "retCode": 10000,
+  "message": "Success",
+  "successData": {
+    "accessToken": "YOUR_ACCESS_TOKEN",
+    "tokenType": "default",
+    "username": "your-username"
+  }
+}

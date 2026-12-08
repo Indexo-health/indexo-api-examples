@@ -1,0 +1,70 @@
+{
+  "retCode": 10000,
+  "message": "Success",
+  "successData": [
+    {
+      "deviceNo": "DEMO00000001",
+      "algVersion": "DEMO-1",
+      "sleepDate": "20260102",
+      "startSleepTime": 1767364560,
+      "wakeUpTime": 1767393480,
+      "onBedTime": 1767363480,
+      "awayBedTime": 1767393840,
+      "sleepDuration": 28920,
+      "deepSleepDuration": 4080,
+      "lightSleepDuration": 19740,
+      "remSleepDuration": 5100,
+      "wakeUpSleepDuration": 1440,
+      "sleepLurkPeriod": 18,
+      "sleepEfficiency": 95,
+      "sleepScore": 78,
+      "sleepLevel": "B",
+      "validErrorType": 1,
+      "ahiAssessment": 0.61,
+      "sleepComment": "",
+      "outBedCount": 0,
+      "avgHeart": 63,
+      "avgBreath": 15,
+      "sleepStatesList": [
+        {
+          "deviceNo": "DEMO00000001",
+          "startTime": 1767363480,
+          "endTime": 1767364560,
+          "sleepState": 0
+        },
+        {
+          "deviceNo": "DEMO00000001",
+          "startTime": 1767364560,
+          "endTime": 1767368640,
+          "sleepState": 3
+        },
+        {
+          "deviceNo": "DEMO00000001",
+          "startTime": 1767368640,
+          "endTime": 1767388380,
+          "sleepState": 1
+        },
+        {
+          "deviceNo": "DEMO00000001",
+          "startTime": 1767388380,
+          "endTime": 1767393480,
+          "sleepState": 2
+        },
+        {
+          "deviceNo": "DEMO00000001",
+          "startTime": 1767393480,
+          "endTime": 1767393840,
+          "sleepState": 0
+        }
+      ],
+      "sleepPartList": [
+        {
+          "deviceNo": "DEMO00000001",
+          "startTime": 1767364560,
+          "endTime": 1767393480,
+          "sleepType": 1
+        }
+      ]
+    }
+  ]
+}

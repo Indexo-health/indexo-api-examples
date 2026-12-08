@@ -1,0 +1,31 @@
+{
+  "retCode": 10000,
+  "message": "Success",
+  "successData": {
+    "sleep_feature_length": 374,
+    "raw_data_length": 8040,
+    "apnea_event_count": 3,
+    "spo2_duration": 19890,
+    "ahi": 0.54,
+    "c_ahi": 0.18,
+    "ahi_adjust": 0.57,
+    "c_ahi_adjust": 0.19,
+    "ahi_assessment": 0.61,
+    "is_ahi_reliable": true,
+    "ahi_reliability_issues": [
+      "none"
+    ],
+    "odi3": 0.18,
+    "odi4": 0.18,
+    "mean_apnea_duration": 19.3,
+    "longest_apnea_duration": 24,
+    "longest_apnea_start_time": 1767379280,
+    "t90": 1.3,
+    "t85": 0.1,
+    "min_spo2": 89,
+    "max_spo2_drop": 5,
+    "max_spo2_drop_start_time": 1767379400,
+    "longest_spo2_drop_duration": 33,
+    "longest_spo2_drop_start_time": 1767379400
+  }
+}
